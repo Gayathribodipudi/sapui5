@@ -1,0 +1,12 @@
+<mvc:View controllerName="fiori.project1.controller.Main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="Hello world">
+    <content>
+    <Text  id="_IDGenText" text=" i am gayathri from guntur">
+    
+
+    </Text>
+    </content>
+    </Page>
+</mvc:View>
